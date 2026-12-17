@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>عيد ميلاد كاجو</title>
+<meta name="claude:search" content="صفحة هدية عيد ميلاد بالعربية لفاطمة (كاجو). صندوق هدية ذهبي يتفتح باللمس ليظهر رسالة تهنئة وأدعية وأمنيات. Arabic golden birthday card with an opening gift box.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+/* layout: one centered invitation column; the gift box is the single bold moment */
+:root{color-scheme:dark;--bg:#14100a;--panel:#1f190e;--gold:#d9b25f;--light:#f7e7b0;--deep:#8a6620;--text:#f3ead3;
+--display:'Aref Ruqaa',serif;--body:'Tajawal',sans-serif}
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 50% 0,var(--panel),var(--bg) 70%) var(--bg);color:var(--text);font:18px/1.9 var(--body);
+padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px;text-align:center}
+main{max-width:560px;margin:auto;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:var(--display);color:var(--gold);margin:0;line-height:1.6}
+h1{font-size:clamp(42px,11vw,68px);color:var(--light)}
+h2{font-size:30px}
+.sub{color:var(--gold);margin:0}
+.gift{position:relative;width:210px;height:230px;margin:24px auto 0;border:0;background:none;cursor:pointer;padding:0;border-radius:12px}
+.gift:focus-visible{outline:2px solid var(--light);outline-offset:8px}
+.gift i{position:absolute;display:block}
+.box{left:15px;right:15px;bottom:0;height:145px;border-radius:4px 4px 14px 14px;background:linear-gradient(105deg,var(--deep),var(--gold) 35%,var(--light) 50%,var(--gold) 65%,var(--deep));box-shadow:0 18px 50px #d9b25f40}
+.lid{left:0;right:0;top:45px;height:46px;border-radius:9px;background:linear-gradient(105deg,var(--deep),var(--light) 48%,var(--deep));box-shadow:0 6px 12px #0008;transition:transform .9s cubic-bezier(.3,1.4,.5,1),opacity .9s;z-index:2}
+.rib{left:91px;width:28px;bottom:0;height:185px;background:#14100a;opacity:.75;z-index:3;border-radius:3px;transition:opacity .5s}
+.bow{left:55px;top:0;width:100px;height:48px;z-index:3;transition:opacity .5s;background:
+radial-gradient(ellipse 25px 20px at 25% 60%,transparent 45%,var(--light) 50%,var(--gold) 95%,transparent),
+radial-gradient(ellipse 25px 20px at 75% 60%,transparent 45%,var(--light) 50%,var(--gold) 95%,transparent)}
+.gift:not(.open){animation:wig 2.4s infinite}
+@keyframes wig{0%,70%,100%{transform:none}76%{transform:rotate(-4deg)}84%{transform:rotate(4deg)}92%{transform:rotate(-2deg)}}
+.open .lid{transform:translate(70px,-120px) rotate(28deg);opacity:0}
+.open .rib,.open .bow{opacity:0}
+.hint{color:var(--light);margin:0}
+.card{border:1px solid var(--deep);outline:1px solid var(--deep);outline-offset:6px;border-radius:120px 120px 18px 18px;padding:64px 22px 34px;background:var(--panel);display:flex;flex-direction:column;gap:16px;margin-top:8px}
+.msg{font-family:var(--display);font-size:28px;color:var(--light);margin:0;line-height:2}
+.card p{margin:0}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+li{padding:12px;border-bottom:1px solid #8a662055}
+.candle{font:500 17px var(--body);color:var(--bg);background:linear-gradient(105deg,var(--gold),var(--light),var(--gold));border:0;border-radius:99px;padding:12px 28px;cursor:pointer;align-self:center}
+.candle:focus-visible{outline:2px solid var(--text);outline-offset:4px}
+#reveal{display:flex;flex-direction:column;gap:42px;animation:up 1s both}
+@keyframes up{from{transform:translateY(28px);opacity:.2}}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<main dir="rtl" lang="ar">
+<p class="sub">هدية صغيرة بمناسبة عيد ميلادك</p>
+<h1>فاطمة محمد</h1>
+<p class="sub">🎂 14 يناير<br><span id="count"></span></p>
+<button class="gift" id="gift" aria-label="افتحي الهدية"><i class="bow"></i><i class="lid"></i><i class="box"></i><i class="rib"></i></button>
+<p class="hint" id="hint">عندك هدية يا كاجوو.. المسي الصندوق 🎁</p>
+<div id="reveal" hidden>
+ <section class="card">
+  <h2>إلى أحلى كاجوو</h2>
+  <p class="msg">كل سنة وانتي طيبة يا كاجوو<br>وعقبال المليون يا رب 🤍</p>
+  <p>انتي مش بس بنت خالتي، انتي أختي. ربنا يديم ضحكتك ويديمك في حياتي.</p>
+  <p class="sub">من ابن خالتك كابوريا 🦀</p>
+ </section>
+ <section><h2>دعواتي ليكي</h2>
+  <ul><li>ربنا يبارك في عمرك ويجعله كله خير</li><li>ربنا يحفظك من كل شر ومن كل عين</li><li>ربنا يرزقك راحة البال وسعادة ما تخلصش</li><li>ربنا يحققلك كل اللي بتتمنيه وزيادة</li></ul>
+ </section>
+ <section><h2>أمنياتي ليكي</h2>
+  <ul><li>سنة كلها أخبار حلوة</li><li>أيام تضحكي فيها من قلبك</li><li>نجاح وتفوق في دراستك ونفرح بيكي دايماً</li></ul>
+ </section>
+ <button class="candle" id="more">اتمني أمنية 🕯️</button>
+ <p class="hint" id="wish" aria-live="polite"></p>
+</div>
+</main>
+<canvas id="c"></canvas>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');let P=[],run=false;
+function burst(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;c.width=innerWidth;c.height=innerHeight;
+for(let i=0;i<150;i++)P.push({x:c.width/2,y:c.height*.4,vx:(Math.random()-.5)*13,vy:-Math.random()*13-2,r:Math.random()*6+3,a:Math.random()*6,l:1,f:['#d9b25f','#f7e7b0','#b88a2e','#fff8e1'][i%4]});
+if(!run){run=true;tick()}}
+function tick(){x.clearRect(0,0,c.width,c.height);P=P.filter(p=>p.l>0);
+for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.25;p.vx*=.99;p.a+=.15;p.l-=.007;x.save();x.globalAlpha=Math.max(p.l,0);x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.f;x.fillRect(-p.r,-p.r/2,p.r*2,p.r);x.restore()}
+if(P.length)requestAnimationFrame(tick);else run=false}
+(()=>{const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate());let y=t.getFullYear(),b=new Date(y,0,14);if(b<t)b=new Date(++y,0,14);const d=Math.round((b-t)/864e5),a=y-2013;
+document.getElementById('count').textContent=d?'باقي على عيد ميلادك الـ'+a+': '+d+' يوم':'النهارده كملتي '+a+' سنة 🎉'})();
+const g=document.getElementById('gift');
+g.onclick=()=>{burst();if(g.classList.contains('open'))return;g.classList.add('open');
+document.getElementById('hint').textContent='كل سنة وانتي طيبة 💛';document.getElementById('reveal').hidden=false};
+document.getElementById('more').onclick=()=>{burst();document.getElementById('wish').textContent='آمين.. ربنا يحققها لك يا كاجوو 🤍'};
+</script>
+
+</body></html>
